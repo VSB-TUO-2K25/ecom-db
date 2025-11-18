@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import Logo from "../../assets/images/logo.png" 
+import Logo from "../../assets/images/logo1.jpg" 
 import CountryDropdown from "../CountryDropdown";
 //import { IoSearchSharp } from "react-icons/io5";
 import Button from "@mui/material/Button";
@@ -15,6 +15,7 @@ const Header = () =>{
 
     const context = useContext(MyContext)
     return(
+        
         <>
         <div className="headerWrapper">
             <div className="top-strip bg-green">
